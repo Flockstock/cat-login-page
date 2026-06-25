@@ -1,0 +1,82 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 800px;
+}
+.frame{
+    
+    background-color: #562E19;
+    width: 510px;
+    height: 510px;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;  
+    border-radius: 35%;
+}
+.card{
+    position:relative;
+    border-radius: 35%;
+    background-color: #AD9A8D;
+    width: 400px;
+    height: 400px;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    gap: 30px;
+    padding:40px;
+    margin: auto;
+}
+#cat-face{
+    
+    width: 400px;
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+
+}
+
+.field{
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 0, 0);
+    display:flex;
+}
+.field input{
+    border-radius: 8px;
+    padding:4px;
+    background-color: #F7FABB;
+    flex: 1;
+    border:hidden;
+}
+#loginBtn{
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 20px; 
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    border:hidden;
+    background-color: #F7FABB;
+    /* cursor:not-allowed; */
+}
+#message{
+
+    color:#5b3421;
+
+    
+    
+    
+}
+@keyframes pop{
+
+    0%{
+        transform: scale(0);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+}
