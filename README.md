@@ -50,7 +50,7 @@ login-page/
 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/Flockstock/cat-login-page.git 
 ```
 
 2. Open project folder
